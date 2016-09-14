@@ -32,6 +32,7 @@ Go to S3 console, create a bucket to share:
 ## iMac config.
 The following let me mount and unmount the bucket on my iMac:
 ```
+install [osxfuse](https://github.com/osxfuse/osxfuse/releases)
 sudo pip install --ignore-installed yas3fs
 
 mkdir -p ~/Desktop/render-toolbox-working
