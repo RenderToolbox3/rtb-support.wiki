@@ -15,7 +15,7 @@ brew install python
 
 Then the pip command worked as above.
 
-# Install Python and the AWS Command Line Interface
+# Configure AWS Command Line Interface
 You also need to configure the AWS Command Line Interface to work with our AWS account:
 ```
 aws configure
