@@ -2,7 +2,7 @@ Here are some instructions for how to mount an S3 bucket on an OS X workstation.
 
 When it works, the S3 bucket will look like it's part of the local file system.  You'll be able to browse the files and open them in the Finder or Matlab.  The data will only be transferred when you actually open a file, so it's OK if you can't fit the whole bucket on your local drive.
 
-# Install Python and the AWS Command Line Interface
+# Install Python and AWS Command Line Interface
 You'll need the [AWS Command Line Interface](http://docs.aws.amazon.com/cli/latest/userguide/installing.html#install-with-pip).  If you have [pip](https://en.wikipedia.org/wiki/Pip_(package_manager)) installed, then it should be easy:
 ```
 sudo pip install awscli
