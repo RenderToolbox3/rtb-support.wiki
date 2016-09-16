@@ -19,13 +19,17 @@ Then the pip command worked as above.
 You also need to configure the AWS Command Line Interface to work with our AWS account:
 ```
 aws configure
+```
+
+It will prompt you for some information:
+```
 AWS Access Key ID: ??? 
 AWS Secret Access Key: ??? 
 Default region name: us-east-1 
 Default output format: json
 ```
 
-It will prompt you for some information.  The first two you can find in the credentials file I sent separately.  The default region should be `us-east-1`, and the default output format should be `json`.
+The first two you can find in the credentials file I sent separately.  The default region should be `us-east-1`, and the default output format should be `json`.
 
 # Install osxfuse
 You need to have [osxfuse](https://osxfuse.github.io/) installed.  This allows you to mount things on the local file system, without getting involved with the kernel.
